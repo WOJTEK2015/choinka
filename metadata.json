@@ -1,0 +1,6 @@
+{
+  "name": "Choinka",
+  "description": "Kreatywne studio dekorowania świątecznej choinki z własnymi ozdobami, zdjęciami i animowanymi światełkami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

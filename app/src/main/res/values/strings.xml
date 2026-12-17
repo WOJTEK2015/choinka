@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Choinka</string>
+    <string name="tab_ornaments">Ozdoby</string>
+    <string name="tab_custom">Własne</string>
+    <string name="tab_lights">Światełka</string>
+    <string name="tab_tree">Choinka</string>
+    <string name="action_lights_on">Włącz lampki</string>
+    <string name="action_lights_off">Wyłącz lampki</string>
+    <string name="action_showcase">Podgląd</string>
+    <string name="action_exit_showcase">Wróć do edycji</string>
+    <string name="action_share_tree">Udostępnij kartkę</string>
+    <string name="action_my_trees">Moje choinki</string>
+    <string name="action_new_ornament">Narysuj ozdobę</string>
+    <string name="action_photo_ornament">Ozdoba ze zdjęcia</string>
+    <string name="hint_tap_tree_ornament">Dotknij choinki, aby powiesić wybraną ozdobę, lub przeciągnij istniejącą</string>
+    <string name="hint_draw_lights">Przeciągnij palcem po choince, aby rozwiesić własny łańcuch lampek</string>
+    <string name="hint_tap_lights">Dotykaj choinki, aby dodać pojedyncze świetlne punkty</string>
+    <string name="empty_custom_ornaments">Nie masz jeszcze własnych ozdób. Narysuj bombkę albo dodaj zdjęcie!</string>
+    <string name="share_chooser_title">Wyślij świąteczną choinkę</string>
+    <string name="tree_saved_default">Moja Choinka</string>
+</resources>
